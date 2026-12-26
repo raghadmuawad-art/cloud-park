@@ -1,0 +1,4 @@
+- UI components from [shadcn/ui](https://ui.shadcn.com/), [MIT license](https://github.com/shadcn-ui/ui/blob/main/LICENSE.md)
+- Original design export from Figma Make, which may include photos from [Unsplash](https://unsplash.com) under the [Unsplash license](https://unsplash.com/license)
+- Admin map image: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors
+- Font: [Cairo](https://fonts.google.com/specimen/Cairo), SIL Open Font License
