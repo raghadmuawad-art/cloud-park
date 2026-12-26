@@ -5,6 +5,8 @@ Built for the **Saudi OpenSource Hackathon 2025** (December 2025).
 
 > موقفك صار أسهل ومضمون: نموذج أولي لمنصة تساعد السائق يلقى موقف متاح ويحجزه، وتعطي المشغّل لوحة تحكم لحالة المواقف.
 
+**[Try the live demo](https://raghadmuawad-art.github.io/cloud-park/)** (enter any name and number, nothing is stored)
+
 | Sign-up | Map | Booking | Admin |
 |---|---|---|---|
 | ![Sign-up](docs/screenshots/01-register.png) | ![Map](docs/screenshots/02-map.png) | ![Booking](docs/screenshots/03-booking.png) | ![Admin](docs/screenshots/05-admin-grid.png) |
